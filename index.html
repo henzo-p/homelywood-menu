@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="description" content="Menu digitale Homelywood Pub & Food">
+  <title>Homelywood — Menu</title>
+  <style>
+    :root{--bg:#0b0b0b;--panel:#151515;--panel2:#1c1c1c;--ink:#f4f0e8;--muted:#c7c0b4;--yellow:#f4b400;--red:#e83c32;--green:#8dbd35;--line:#3b2d07;--shadow:0 16px 45px rgba(0,0,0,.42)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.45;background-image:radial-gradient(circle at 20% 0%,rgba(244,180,0,.08),transparent 32%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.015) 1px,transparent 1px);background-size:auto,28px 28px,28px 28px}
+    a{color:inherit}.hero{min-height:92svh;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:#000}.hero::before{content:"";position:absolute;inset:0;background:url('assets/pub.jpg') center/cover no-repeat;filter:saturate(.9) contrast(1.12) brightness(.55)}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.9) 78%,#0b0b0b)}
+    .hero-inner{position:relative;z-index:1;width:min(980px,100%);margin:auto;padding:38px 20px 42px;text-align:center}.logo{width:min(88vw,680px);height:auto;filter:drop-shadow(0 6px 0 #000) drop-shadow(0 0 18px rgba(244,180,0,.34));background:rgba(255,255,255,.96);padding:10px 18px;border-radius:18px;transform:rotate(-1deg)}
+    .claim{margin:26px auto 0;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:clamp(1.15rem,4.5vw,2.3rem)}.claim b{color:var(--yellow)}.subclaim{color:#eee;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-top:8px}.scroll{display:inline-flex;margin-top:28px;border:1px solid rgba(244,180,0,.55);padding:11px 16px;text-decoration:none;border-radius:999px;background:rgba(0,0,0,.45);font-weight:800;color:var(--yellow)}
+    .sticky{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(244,180,0,.25);overflow-x:auto}.nav{display:flex;gap:8px;padding:10px 12px;width:max-content}.nav a{text-decoration:none;padding:9px 13px;border:1px solid #3b310f;border-radius:999px;font-weight:800;font-size:.82rem;white-space:nowrap}.nav a:hover,.nav a:focus{background:var(--yellow);color:#111}
+    main{width:min(980px,100%);margin:auto;padding:0 14px 80px}.section{scroll-margin-top:72px;padding-top:44px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px;border-bottom:3px solid var(--yellow);padding-bottom:10px}.section h2{margin:0;font-size:clamp(2rem,8vw,4.2rem);line-height:.92;text-transform:uppercase;letter-spacing:.01em}.section h2 span{color:var(--yellow)}.intro{color:var(--muted);margin:-4px 0 22px;font-size:.95rem}.grid{display:grid;grid-template-columns:1fr;gap:13px}.card{position:relative;background:linear-gradient(145deg,#191919,#101010);border:1px solid #352d19;border-radius:16px;padding:18px;box-shadow:var(--shadow);overflow:hidden}.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--yellow),transparent)}
+    .card-top{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}.name{font-size:1.28rem;font-weight:950;text-transform:uppercase;line-height:1.05}.subtitle{color:var(--yellow);font-weight:900;margin-top:4px;font-size:.78rem;text-transform:uppercase}.price{font-size:1.5rem;color:var(--yellow);font-weight:950;white-space:nowrap}.desc{color:#e5dfd4;margin:12px 0 0;font-size:.93rem}.pair{margin-top:13px;padding-top:11px;border-top:1px dashed #54420e;color:#f0c94f;font-weight:800;font-size:.84rem}.badge{display:inline-block;margin:9px 6px 0 0;border-radius:999px;padding:4px 8px;font-size:.68rem;font-weight:950;letter-spacing:.05em;text-transform:uppercase}.hot{background:var(--red);color:#fff}.veg{background:var(--green);color:#101010}.new{background:var(--yellow);color:#111}.home{background:#2c2c2c;color:#fff;border:1px solid #555}.limited{background:#fff;color:#111}
+    .footer{margin-top:58px;padding:34px 20px;text-align:center;border-top:1px solid #2d2d2d;color:#bdb6aa}.footer .mini-logo{width:min(76vw,440px);background:#fff;padding:8px 14px;border-radius:12px}.notice{background:#211b08;border:1px solid #725905;color:#f6d765;padding:13px 14px;border-radius:12px;margin:18px 0;font-size:.88rem}.topbtn{position:fixed;right:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:var(--yellow);color:#111;border:0;font-size:1.25rem;font-weight:900;box-shadow:var(--shadow);cursor:pointer}
+    @media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.feature{grid-column:span 2}.hero-inner{padding-bottom:70px}.card{padding:22px}.name{font-size:1.45rem}.desc{font-size:1rem}}
+    @media print{.sticky,.topbtn,.scroll{display:none}.hero{min-height:90vh}.card{break-inside:avoid;box-shadow:none}.section{break-before:page}}
+  </style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <img class="logo" src="assets/logo.png" alt="Homelywood">
+    <div class="claim">Craft Burgers · <b>Craft Beer</b></div>
+    <div class="subclaim">Good food · Good people · Good vibes</div>
+    <a class="scroll" href="#menu">Scorri il menu ↓</a>
+  </div>
+</header>
+<nav class="sticky" aria-label="Categorie"><div class="nav">
+  <a href="#sfizi">Sfizi</a><a href="#burritos">Burritos</a><a href="#wraps">Wrap</a><a href="#piadine">Piadine</a><a href="#chicken">Chicken</a><a href="#angus">Angus</a><a href="#pop">Pop Burger</a><a href="#tegami">Tegami</a><a href="#smash">Smash XXL</a>
+</div></nav>
+<main id="menu">
+  <section class="section" id="sfizi"><div class="section-head"><h2>Aperitivi <span>& Sfizi</span></h2></div><div class="grid">
+    <article class="card feature"><div class="card-top"><div><div class="name">Pork Pop-Corn</div><div class="subtitle">La specialità artigianale Homelywood</div></div><div class="price">€ 7,50</div></div><span class="badge limited">Fino a esaurimento</span><span class="badge home">Homemade</span><p class="desc">Cotenna di pancetta nostrana sbollentata, disidratata e soffiata espressa in olio bollente, rigirata nel nostro rub speciale. Leggera come una nuvola e croccante come un pop-corn, con salsa honey mustard.</p><div class="pair">🍺 Abbinamento: Ichnusa Non Filtrata</div></article>
+    <article class="card"><div class="card-top"><div class="name">Patatine Crinkle o Twister</div><div class="price">€ 7,50</div></div><p class="desc">Patatine dal taglio ondulato McCain o a spirale Lamb Weston, dorate e super croccanti. Con maionese e ketchup.</p><div class="pair">🍺 Pilsner Urquell o Spaten</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Crinkle “Bacon & Cheese Explosion”</div></div><div class="price">€ 9,50</div></div><span class="badge new">Golosa</span><p class="desc">Crinkle con salsa al formaggio, Bacon Jam artigianale e maionese al bacon.</p><div class="pair">🍺 Double IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Twister “Bravas”</div><div class="price">€ 8,50</div></div><span class="badge hot">Piccante</span><p class="desc">Twister con salsa brava, salsa al formaggio e salsa BBQ classica.</p><div class="pair">🍺 West Coast IPA o Luppoloid IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Patate Steakhouse</div><div class="price">€ 8,50</div></div><p class="desc">Patate rustiche con buccia, servite con maionese al pepe e lime, salsa cremosa al pepe nero e BBQ senape e miele.</p><div class="pair">🍺 Leffe Rouge</div></article>
+    <article class="card"><div class="card-top"><div class="name">Nuggets di Pollo</div><div class="price">€ 6,50</div></div><p class="desc">Bocconcini di pollo fritti in panatura dorata, con salsa BBQ.</p><div class="pair">🍺 Hoegaarden</div></article>
+    <article class="card"><div class="card-top"><div class="name">Ali di Pollo</div><div class="price">€ 7 / 9,50 / 12</div></div><p class="desc">6, 10 o 14 alette. Scegli tra lisce, BBQ o Messican con BBQ e Sriracha.</p><div class="pair">🍺 IPA o Double IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Jalapeños Fritti</div><div class="price">€ 6,50</div></div><span class="badge hot">Hot</span><p class="desc">Peperoncini verdi ripieni di formaggio cremoso, con salsa Sriracha.</p><div class="pair">🍺 White IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Homelywood Nachos XXL</div><div class="price">€ 12,00</div></div><p class="desc">Nachos con chili con carne, salsa Cheddar, jalapeños e maionese al pepe nero e lime.</p><div class="pair">🍺 West Coast IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Anelli di Cipolla alla Birra</div><div class="price">€ 6,50</div></div><p class="desc">Anelli dorati in pastella alla birra, con honey mustard.</p><div class="pair">🍺 Franziskaner Weiss</div></article>
+    <article class="card"><div class="card-top"><div class="name">Arrosticini di Agnello</div><div class="price">€ 15,00</div></div><p class="desc">10 pezzi; oltre €1,00 al pezzo. Cotti alla griglia e serviti al naturale.</p><div class="pair">🍺 Guinness</div></article>
+  </div></section>
+
+  <section class="section" id="burritos"><div class="section-head"><h2>Burritos <span>Tradizionali</span></h2></div><p class="intro">Tortillas giganti con riso Basmati allo zenzero, lime e coriandolo. Servite con nachos e salse Homelywood.</p><div class="grid">
+    <article class="card"><div class="card-top"><div class="name">Chicken Burrito</div><div class="price">€ 13,00</div></div><p class="desc">Pulled chicken estivo, riso Basmati, pomodoro fresco, salsa al formaggio e maionese pepe e lime.</p><div class="pair">🍺 Hoegaarden</div></article>
+    <article class="card"><div class="card-top"><div class="name">Messican Burrito</div><div class="price">€ 13,00</div></div><span class="badge hot">Hot</span><p class="desc">Chili con carne, riso Basmati, peperoni e cipolle, fagioli neri, jalapeños e Sriracha.</p><div class="pair">🍺 West Coast IPA o Luppoloid IPA</div></article>
+  </div></section>
+
+  <section class="section" id="wraps"><div class="section-head"><h2>I Wrap <span>di Pollo Fritto</span></h2></div><div class="grid">
+    <article class="card"><div class="card-top"><div><div class="name">Il Wrap di Pollo Croccante</div><div class="subtitle">La ricetta storica</div></div><div class="price">€ 9,00</div></div><p class="desc">Pollo fritto in doppia panatura, Cheddar, lattuga, cipolla cruda e salsa BBQ.</p><div class="pair">🍺 Leffe Rouge</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Il Crispy Jam Wrap</div><div class="subtitle">La nuova variante gourmet</div></div><div class="price">€ 10,00</div></div><p class="desc">Pollo fritto, scamorza affumicata, Bacon Jam artigianale e iceberg.</p><div class="pair">🍺 Leffe Rouge o Double IPA</div></article>
+  </div></section>
+
+  <section class="section" id="piadine"><div class="section-head"><h2>Le Piadine <span>Tradizionali</span></h2></div><div class="grid">
+    <article class="card"><div class="card-top"><div class="name">Cotto o Mortadella & Brie</div><div class="price">€ 7,50</div></div><p class="desc">Brie fuso alla piastra, lattuga e pomodoro fresco.</p><div class="pair">🍺 Spaten</div></article>
+    <article class="card"><div class="card-top"><div class="name">Crudo o Coppa & Mozzarella</div><div class="price">€ 8,50</div></div><p class="desc">Mozzarella filante, iceberg e pomodoro ramato.</p><div class="pair">🍺 Pilsner Urquell</div></article>
+  </div></section>
+
+  <section class="section" id="chicken"><div class="section-head"><h2>Chicken <span>Burger</span></h2></div><p class="intro">Serviti con patatine fritte.</p><div class="grid">
+    <article class="card feature"><div class="card-top"><div><div class="name">Alabama Crunch</div><div class="subtitle">Il classico</div></div><div class="price">€ 15,00</div></div><span class="badge new">Staff Pick</span><p class="desc">Brioche bun, pollo fritto in doppia panatura, iceberg, pomodoro e maionese artigianale al pepe nero e lime.</p><div class="pair">🍺 White IPA o Pilsner Urquell</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Tender Crisp & Jam</div><div class="subtitle">Il nuovo goloso</div></div><div class="price">€ 16,00</div></div><p class="desc">Pollo fritto gigante, Cheddar, Bacon Jam, cipolla fritta croccante, iceberg e maionese pepe e lime.</p><div class="pair">🍺 West Coast IPA</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Pollok</div><div class="subtitle">Il pollo sfilacciato</div></div><div class="price">€ 15,50</div></div><p class="desc">Pollo sfilacciato con porri, carote e pomodoro, mais, fagiolini, mozzarella fusa e BBQ affumicata.</p><div class="pair">🍺 Franziskaner Weiss</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Buffalo Wild Chicken</div><div class="subtitle">Il pungente</div></div><div class="price">€ 16,50</div></div><span class="badge hot">Hot</span><p class="desc">Pollo fritto, scamorza affumicata, coppa croccante, jalapeños, salsa brava, BBQ, iceberg e cipolla.</p><div class="pair">🍺 Double IPA</div></article>
+  </div></section>
+
+  <section class="section" id="angus"><div class="section-head"><h2>Burger Classici <span>di Angus</span></h2></div><p class="intro">Patty singolo da 175 g; versione Double da 350 g. Serviti con patatine fritte.</p><div class="grid">
+    <article class="card"><div class="card-top"><div class="name">Cheese Burger</div><div class="price">€ 14 / 18,50</div></div><p class="desc">Cheddar, cetriolini pickles, cipolla fresca, ketchup e senape.</p><div class="pair">🍺 Spaten o Pilsner Urquell</div></article>
+    <article class="card"><div class="card-top"><div class="name">Cheese Deluxe</div><div class="price">€ 15 / 19,50</div></div><p class="desc">Cheddar, iceberg, pomodoro fresco e cipolla.</p><div class="pair">🍺 Ichnusa Non Filtrata</div></article>
+    <article class="card"><div class="card-top"><div class="name">Cheese Bacon</div><div class="price">€ 15,50 / 20</div></div><p class="desc">Cheddar e bacon affumicato piastrato croccante.</p><div class="pair">🍺 Luppoloid IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">New Yorker</div><div class="price">€ 17 / 21,50</div></div><p class="desc">Cheddar, bacon croccante e uovo all'occhio di bue.</p><div class="pair">🍺 West Coast IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Smoke House</div><div class="price">€ 17 / 21,50</div></div><span class="badge new">Best seller</span><p class="desc">Scamorza affumicata, bacon croccante, iceberg, cipolla fresca e BBQ.</p><div class="pair">🍺 Leffe Rouge o Guinness</div></article>
+    <article class="card"><div class="card-top"><div class="name">New Mexican</div><div class="price">€ 18,50 / 22,50</div></div><span class="badge hot">Tex-Mex</span><p class="desc">Cheddar, jalapeños, chili con carne, fagioli neri, nachos sbriciolati e salsa al formaggio.</p><div class="pair">🍺 Double IPA</div></article>
+  </div></section>
+
+  <section class="section" id="pop"><div class="section-head"><h2>Special <span>“Pop” Burger</span></h2></div><div class="grid">
+    <article class="card"><div class="card-top"><div><div class="name">Avanti “Prodi”</div><div class="subtitle">Il bolognese pop</div></div><div class="price">€ 16,50</div></div><p class="desc">Ciabatta, mortadella Bologna IGP grigliata, scamorza affumicata, peperoni agrodolci, honey mustard e cipolla fritta.</p><div class="pair">🍺 West Coast IPA</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Grabby Patty</div><div class="subtitle">Il crispy pop</div></div><div class="price">€ 17,50</div></div><p class="desc">Angus, coppa croccante, mozzarella fior di latte fritta, iceberg, pomodoro e Honey-Baconaise.</p><div class="pair">🍺 Double IPA</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Lo Zucchino</div><div class="subtitle">Il vegetarian pop</div></div><div class="price">€ 14,50</div></div><span class="badge veg">Vegetariano</span><p class="desc">Burger mediterraneo con verdure, Brie fuso, zucchine grigliate e peperoni in agrodolce.</p><div class="pair">🍺 Hoegaarden o White IPA</div></article>
+  </div></section>
+
+  <section class="section" id="tegami"><div class="section-head"><h2>I Tegami <span>dello Chef</span></h2></div><p class="intro">Burger tagliati in due e serviti caldissimi nel tegame, affogati nelle nostre salse artigianali.</p><div class="grid">
+    <article class="card"><div class="card-top"><div><div class="name">Juicy Lucy</div><div class="subtitle">Il cuore filante</div></div><div class="price">€ 18,50</div></div><p class="desc">Angus da 175 g con cuore di Cheddar, bacon, iceberg e jalapeños. Nel tegame con salsa Cheddar calda.</p><div class="pair">🍺 Pilsner Urquell o West Coast IPA</div></article>
+    <article class="card"><div class="card-top"><div><div class="name">Oklahoma Steakhouse King</div><div class="subtitle">Il re della croccantezza</div></div><div class="price">€ 19,50</div></div><p class="desc">Ciabatta, Angus, Brie, cipolla grigliata, lardo speziato, petali di patate e cipolla fritta. Nel tegame con salsa al pepe nero.</p><div class="pair">🍺 Guinness</div></article>
+  </div></section>
+
+  <section class="section" id="smash"><div class="section-head"><h2>Giganti <span>Smash XXL</span></h2></div><p class="intro">Smashati a ferro rovente e serviti con patatine fritte.</p><div class="grid">
+    <article class="card"><div class="card-top"><div class="name">Double Smash Bacon Supreme</div><div class="price">€ 22,50</div></div><p class="desc">Quattro patty di Angus, Cheddar tra gli strati, bacon, lardo speziato, Bacon Jam, iceberg e Beaconaise.</p><div class="pair">🍺 Double IPA</div></article>
+    <article class="card"><div class="card-top"><div class="name">Double Monster Crunch Smash Burger</div><div class="price">€ 22,50</div></div><p class="desc">Due patty di Angus con Cheddar, pollo fritto con Brie, coppa croccante, anelli di cipolla, iceberg, BBQ e maionese pepe e lime.</p><div class="pair">🍺 Double IPA</div></article>
+  </div></section>
+
+  <div class="notice">Le informazioni su allergeni, disponibilità e variazioni stagionali possono essere richieste al personale.</div>
+  <footer class="footer"><img class="mini-logo" src="assets/logo.png" alt="Homelywood"><p>Good food · Good people · Good vibes</p><p>Menu digitale — Homelywood Pub & Food</p></footer>
+</main>
+<button class="topbtn" aria-label="Torna su" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}}));
+</script>
+</body></html>
